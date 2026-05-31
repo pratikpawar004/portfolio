@@ -1,16 +1,69 @@
-# React + Vite
+# Pratik Pawar Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
 
-Currently, two official plugins are available:
+This is my personal portfolio website built using React and Vite. The portfolio showcases my skills, projects, resume, and contact information.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+* About Me Section
+* Skills Section
+* Projects Showcase
+* Resume Download
+* Contact Information
+* Responsive Design
+* Fast Performance using Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+* React.js
+* Vite
+* JavaScript
+* HTML5
+* CSS3
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Projects Included
+
+### AQI Prediction System
+
+Machine Learning project for predicting Air Quality Index using Python and Power BI.
+
+### Face Detection Attendance System
+
+Real-time attendance management system using Flask and OpenCV.
+
+### Indian Kids Screen Time Analysis
+
+Interactive Power BI dashboard for screen time analysis.
+
+### Student Database Analysis
+
+SQL-based data analysis project using MySQL.
+
+## Installation
+
+```bash
+npm install
+npm run dev
+```
+
+## Production Build
+
+```bash
+npm run build
+```
+
+## Live Website
+
+Portfolio Website:
+(Add your Vercel URL here after deployment)
+
+## Author
+
+Pratik Pawar
+
+LinkedIn:
+https://www.linkedin.com/in/pratik-pawar004/
+
+GitHub:
+https://github.com/pratikpawar004
