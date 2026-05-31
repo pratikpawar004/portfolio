@@ -56,7 +56,8 @@ npm run build
 ## Live Website
 
 Portfolio Website:
-[(Add your Vercel URL here after deployment)](https://portfolio-mauve-two-qbta2logzf.vercel.app/)
+
+https://portfolio-mauve-two-qbta2logzf.vercel.app/
 
 ## Author
 
